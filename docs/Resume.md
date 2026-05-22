@@ -2,7 +2,7 @@
 
 # MARK FRANCO
 
-**Toronto, Ontario, Canada**
+**Toronto, Ontario, Canada** · 📞 [416-557-7418](tel:+14165577418) · ✉️ [codecentre@hotmail.com](mailto:codecentre@hotmail.com)
 [linkedin.com/in/codecentre](https://www.linkedin.com/in/codecentre/) · [github.com/MTCMarkFranco](https://github.com/MTCMarkFranco) · 127+ GitHub Repositories
 
 ---
@@ -87,6 +87,7 @@ This blend of **CXO-grade communication, structured ideation, and end-to-end roa
 
 | Project | Description | Tech |
 |---------|-------------|------|
+| [lambda-rag](https://github.com/MTCMarkFranco/lambda-rag) | Deterministic, auditable, rules-over-documents accelerator for contracts, architecture review, and any rule-driven workflow — idempotent and legal-scrutiny-grade | C#, .NET 9, Microsoft RulesEngine, Microsoft Agent Framework, Bicep |
 | [rules-iq](https://github.com/MTCMarkFranco/rules-iq) | Agentic rules transformation engine — containerized microservice with multi-phase prompt contracts | C#, Blazor, Azure AI Foundry, Bicep |
 | [schematic-iq](https://github.com/MTCMarkFranco/schematic-iq) | AI reverse-engineering pipeline for electrical schematics — 95–99% extraction accuracy | Python, OpenCV, Azure OpenAI |
 | [architecture-review-board](https://github.com/MTCMarkFranco/architecture-review-board) | AI solution-design validation against organizational policy + Terraform IaC generation | React, Flask, Azure AI Search, Semantic Kernel |
@@ -149,7 +150,7 @@ Financial Services & Capital Markets · Insurance · Energy & Utilities · Manuf
 ## Education
 
 **Sheridan College** — *Oakville, Ontario*
-Computer Systems Technician — Software Engineering · *1994 – 1998*
+Software Engineering · *1994 – 1998*
 
 ---
 

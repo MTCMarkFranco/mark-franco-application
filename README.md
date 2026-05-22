@@ -28,7 +28,7 @@
   <a href="./resume-mcp-server/">🤖 MCP Server</a> •
   <a href="./COVER_LETTER.md">✉️ Cover Letter Template</a> •
   <a href="https://mtcmarkfranco.github.io/mark-franco-application/">🌐 Web Version</a> •
-  <a href="./docs/Resume.pdf">⬇️ PDF</a> •
+  <a href="./docs/Mark-Franco.pdf">⬇️ PDF</a> •
   <a href="https://www.linkedin.com/in/codecentre/">🔗 LinkedIn</a> •
   <a href="https://medium.com/@codecentre76">✍️ Medium</a>
 </p>
@@ -53,7 +53,8 @@ Because I apply for roles that demand technical credibility, and I believe in **
 
 # MARK FRANCO
 
-**Toronto, Ontario, Canada** · [linkedin.com/in/codecentre](https://www.linkedin.com/in/codecentre/) · [github.com/MTCMarkFranco](https://github.com/MTCMarkFranco) · 127+ GitHub Repositories
+**Toronto, Ontario, Canada** · 📞 [416-557-7418](tel:+14165577418) · ✉️ [codecentre@hotmail.com](mailto:codecentre@hotmail.com)  
+[linkedin.com/in/codecentre](https://www.linkedin.com/in/codecentre/) · [github.com/MTCMarkFranco](https://github.com/MTCMarkFranco) · 127+ GitHub Repositories
 
 ---
 
@@ -126,6 +127,7 @@ Technical depth only matters when it translates to business outcomes. Across nea
 
 ### 🏗️ Cloud-Native & Modernization
 
+- **[lambda-rag](https://github.com/MTCMarkFranco/lambda-rag)** — Deterministic, auditable, rules-over-documents accelerator for contracts, architecture review, and any rule-driven workflow — idempotent and legal-scrutiny-grade. *C#, .NET 9, Microsoft RulesEngine, Microsoft Agent Framework, Bicep*
 - **[rules-iq](https://github.com/MTCMarkFranco/rules-iq)** — Agentic rules transformation engine converting policy documents into executable business rules. Containerized microservice with 16 prompt contracts across 8 phases. *C#, Blazor, Azure AI Foundry, Bicep*
 - **[architecture-review-board](https://github.com/MTCMarkFranco/architecture-review-board)** — AI-powered solution design validation against organizational policies with Terraform IaC generation. *React, Flask, Azure AI Search, Semantic Kernel*
 - **[msal-passkey-force](https://github.com/MTCMarkFranco/msal-passkey-force)** — Enterprise kiosk app with triple auth (PKCE + Device Code + Passkey). App Service hosted. *React, Node.js, Entra ID, WebAuthn*

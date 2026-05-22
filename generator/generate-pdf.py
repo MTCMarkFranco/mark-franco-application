@@ -11,7 +11,7 @@ from fpdf import FPDF
 
 ROOT = Path(__file__).resolve().parent.parent
 MD = ROOT / "docs" / "Resume.md"
-OUT = ROOT / "docs" / "Resume.pdf"
+OUT = ROOT / "docs" / "Mark-Franco.pdf"
 FONTS = Path(r"C:\Windows\Fonts")
 
 # ── GitHub-style palette (matches docs/index.html) ──────────────────────
@@ -32,6 +32,8 @@ TABLE_ALT_BG  = (250, 251, 252)
 
 NAME = "Mark Franco"
 LOC  = "Toronto, Ontario, Canada"
+PHONE = "416-557-7418"
+EMAIL = "codecentre@hotmail.com"
 LINKEDIN_URL = "https://www.linkedin.com/in/codecentre/"
 GITHUB_URL = "https://github.com/MTCMarkFranco"
 MEDIUM_URL = "https://medium.com/@codecentre76"
@@ -137,9 +139,9 @@ def parse_markdown(md_text: str):
 def render_hero(pdf: ResumePDF):
     # Dark hero band
     pdf.set_fill_color(*HERO_DARK)
-    pdf.rect(0, 0, pdf.w, 48, "F")
+    pdf.rect(0, 0, pdf.w, 54, "F")
     # Name
-    pdf.set_y(12)
+    pdf.set_y(11)
     pdf.set_font("SegoeUISB", "", 26)
     pdf.set_text_color(*HERO_TEXT)
     pdf.cell(0, 11, NAME, align="C", new_x="LMARGIN", new_y="NEXT")
@@ -148,13 +150,24 @@ def render_hero(pdf: ResumePDF):
     pdf.set_text_color(*HERO_MUTED)
     pdf.cell(0, 6, "Principal Solution Engineer  -  Microsoft Innovation Hub",
              align="C", new_x="LMARGIN", new_y="NEXT")
-    # Location
+    # Location + contact
     pdf.set_font("SegoeUI", "", 9)
     pdf.cell(0, 5, LOC, align="C", new_x="LMARGIN", new_y="NEXT")
+    # Phone + email row
+    pdf.set_font("SegoeUI", "", 9)
+    pdf.set_text_color(*BLUE)
+    contact = f"{PHONE}     {EMAIL}"
+    tw = pdf.get_string_width(contact) + 4
+    pdf.set_x((pdf.w - tw) / 2)
+    pdf.write(5, PHONE, f"tel:+1{PHONE.replace('-', '')}")
+    pdf.set_text_color(*HERO_MUTED)
+    pdf.write(5, "     ")
+    pdf.set_text_color(*BLUE)
+    pdf.write(5, EMAIL, f"mailto:{EMAIL}")
+    pdf.ln(5)
     # Links row
     pdf.set_font("SegoeUI", "", 9)
     pdf.set_text_color(*BLUE)
-    pdf.ln(1)
     label = "LinkedIn  -  GitHub  -  Medium"
     tw = pdf.get_string_width(label) + 4
     pdf.set_x((pdf.w - tw) / 2)
@@ -234,6 +247,12 @@ def render(sections, pdf: ResumePDF):
         if t == "p":
             txt = strip_md(sec["text"])
             if not txt:
+                continue
+            # Skip contact-info paragraphs (already in hero)
+            low = txt.lower()
+            if ("linkedin.com/in/codecentre" in low
+                    or "codecentre@hotmail.com" in low
+                    or "416-557-7418" in low):
                 continue
             pdf.ensure_space(8)
             pdf.set_font("SegoeUI", "", 9.8)
